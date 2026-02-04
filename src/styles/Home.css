@@ -1,0 +1,180 @@
+/* GLOBAL */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  color: #222;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background-image: url("https://images.unsplash.com/photo-1489987707025-afc232f7ea0f");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  height: 100%;
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.35),
+    rgba(0, 0, 0, 0.55)
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #fff;
+  text-shadow: 0 6px 25px rgba(0, 0, 0, 0.8);
+}
+
+.hero-overlay p {
+  font-size: 1.15rem;
+  margin-top: 10px;
+  color: #f1f1f1;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.hero-overlay button {
+  margin-top: 35px;
+  padding: 14px 38px;
+  border-radius: 30px;
+  background: #fff;
+  color: #000;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.hero-overlay button:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 80px 40px;
+  background: #fafafa;
+}
+
+.feature-card {
+  background: white;
+  padding: 40px 25px;
+  text-align: center;
+  max-width: 260px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+.feature-card svg {
+  font-size: 42px;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+/* BRAND STORY */
+.brand-story {
+  padding: 90px 20px;
+  text-align: center;
+  background: white;
+}
+
+.brand-story h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.brand-story p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* COLLECTION */
+.collection {
+  height: 60vh;
+  background-image: url("https://images.unsplash.com/photo-1520975916090-3105956dac38");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 60px;
+}
+
+.collection-text {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 50px;
+  max-width: 420px;
+  border-radius: 16px;
+}
+
+.collection-text button {
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 25px;
+  border: none;
+  background: #111;
+  color: white;
+}
+
+/* HIGHLIGHTS */
+.highlights {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 80px 40px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.highlights div {
+  max-width: 260px;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+  padding: 80px 20px;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+.testimonial p {
+  max-width: 700px;
+  margin: auto;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .features,
+  .highlights {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .collection {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,129 @@
+/* SHOP PAGE */
+.shop {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 80px 40px;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Dark overlay to make text readable */
+.shop::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.shop h2 {
+  position: relative;
+  z-index: 1;
+  font-size: 2.5rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Category Grid */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 1;
+}
+
+.category-btn {
+  height: 200px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 20px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.category-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Category Backgrounds */
+.category-btn.men {
+  background-image: url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80");
+}
+
+.category-btn.women {
+  background-image: url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80");
+}
+
+.category-btn.babies {
+  background-image: url("https://images.unsplash.com/photo-1604917621956-10dfa7cce2e9?auto=format&fit=crop&w=800&q=80");
+}
+
+.category-btn.others {
+  background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80");
+}
+
+/* Featured Collection Grid */
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Product Card Hover */
+.shop-grid > * {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shop-grid > *:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .shop h2 {
+    font-size: 2rem;
+  }
+
+  .category-btn {
+    font-size: 1.2rem;
+    height: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop {
+    padding: 60px 20px;
+  }
+
+  .categories {
+    grid-template-columns: 1fr;
+  }
+
+  .category-btn {
+    height: 150px;
+    font-size: 1.1rem;
+  }
+}

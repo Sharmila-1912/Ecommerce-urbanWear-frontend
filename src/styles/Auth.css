@@ -1,0 +1,98 @@
+/* BACKGROUND */
+.auth-bg {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.auth-card {
+  background: rgba(255, 255, 255, 0.96);
+  padding: 45px 50px;
+  width: 380px;
+  border-radius: 18px;
+  text-align: center;
+
+  /* ReactBits-style soft elevation */
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.12),
+    0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADING */
+.auth-card h2 {
+  margin-bottom: 25px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* INPUT FIELDS */
+.auth-card input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+/* INPUT FOCUS EFFECT */
+.auth-card input:focus {
+  outline: none;
+  background: #fff;
+  border-color: #000;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.06);
+}
+
+/* BUTTON */
+.auth-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.auth-card button:hover {
+  background: #222;
+  transform: translateY(-1px);
+}
+
+/* TEXT BELOW */
+.auth-card p {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #333;
+}
+
+.auth-card p:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .auth-card {
+    width: 90%;
+    padding: 35px;
+  }
+}
